@@ -19,7 +19,9 @@ Tester kommer implementeras för att verifiera att programmet producerar korrekt
 
 Programmet bör ha minst en funktion per kontroll som ska ske. All kod som återanvänds bör läggas i en egen funktion. Hämtningen av data från JSON-filen bör även det vara i en egen funktion.
 
-Hela projektet versionshanteras med Git och GitHub. Commits sker löpande med tydliga commit-meddelanden.'
+Hela projektet versionshanteras med Git och GitHub. Commits sker löpande med tydliga commit-meddelanden.
+
+AI kommer användas löpande under projektets gång, främst för att planera och kvalitetskontroller, och även debugging. AI kommer användas för att generera våra simulerade användarkonton.
 
 ## Teknisk implementation
 

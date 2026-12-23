@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1001,
+    "username": "elin.andersson",
+    "active": true,
+    "role": "user",
+    "mfa_enabled": true,
+    "last_login_days": 2,
+    "department": "IT"
+  },
+  {
+    "id": 1002,
+    "username": "oskar.lind",
+    "active": true,
+    "role": "admin",
+    "mfa_enabled": false,
+    "last_login_days": 1,
+    "department": "IT"
+  },
+  {
+    "id": 1003,
+    "username": "maya.nilsson",
+    "active": true,
+    "role": "user",
+    "mfa_enabled": false,
+    "last_login_days": 5,
+    "department": "Finance"
+  },
+  {
+    "id": 1004,
+    "username": "noah.berg",
+    "active": false,
+    "role": "user",
+    "mfa_enabled": false,
+    "last_login_days": 120,
+    "department": "Sales"
+  },
+  {
+    "id": 1005,
+    "username": "sara.karlsson",
+    "active": true,
+    "role": "admin",
+    "mfa_enabled": true,
+    "last_login_days": 3,
+    "department": "IT"
+  },
+  {
+    "id": 1006,
+    "username": "leo.eriksson",
+    "active": true,
+    "role": "user",
+    "mfa_enabled": true,
+    "last_login_days": 95,
+    "department": "Operations"
+  },
+  {
+    "id": 1007,
+    "username": "ella.holm",
+    "active": true,
+    "role": "service",
+    "mfa_enabled": false,
+    "last_login_days": 0,
+    "department": "IT"
+  },
+  {
+    "id": 1008,
+    "username": "axel.sund",
+    "active": true,
+    "role": "user",
+    "mfa_enabled": true,
+    "last_login_days": 30,
+    "department": "Support"
+  },
+  {
+    "id": 1009,
+    "username": "alma.forsberg",
+    "active": false,
+    "role": "admin",
+    "mfa_enabled": true,
+    "last_login_days": 210,
+    "department": "IT"
+  },
+  {
+    "id": 1010,
+    "username": "ville.ek",
+    "active": true,
+    "role": "user",
+    "mfa_enabled": true,
+    "last_login_days": 45,
+    "department": "HR"
+  }
+]
