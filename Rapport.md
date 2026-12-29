@@ -6,7 +6,7 @@ Organisationer bör regelbundet kontrollera status på de konton som finns. Ett 
 
 Ett program ska utvecklas i Python som ska användas för att granska simulerade användarkonton. Syftet är att flagga problem och åtgärder som behöver tas för att öka säkerheten inom en organisation.
 
-Programmet kommer att hämta data från en JSON-fil men simulerade användarkonton. Datan kommer valideras och sedan gå igenom fyra kontroller. Information om körningen kommer skrivas ut i konsolen, och tydligt markera vilka konton som inte passerade kontrollerna och varför.
+Programmet kommer att hämta data från en JSON-fil men simulerade användarkonton. Datan kommer valideras och sedan gå igenom två kontroller. Information om körningen kommer skrivas ut i konsolen, och tydligt markera vilka konton som inte passerade kontrollerna och varför.
 
 Kontrollerna som initalt planeras är följande:
 
